@@ -12,6 +12,17 @@ This setup monitors system-level metrics from a local machine using Node Exporte
 * Node Exporter
 * Docker
 
+## How to Run
+
+Clone the repo and run:
+
+docker-compose up
+
+Then access:
+
+- Grafana: http://localhost:3000  
+- Prometheus: http://localhost:9090  
+
 ## What I Did
 
 * Set up Prometheus to collect system metrics
