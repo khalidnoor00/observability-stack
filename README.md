@@ -31,6 +31,13 @@ This project is a simple monitoring setup using Prometheus and Grafana to track 
 * Had issues getting Grafana to connect to Prometheus at first, which turned out to be a wrong URL. Fixed it by correcting the data source and testing the connection.
 * Grafana’s UI was a bit confusing initially, especially the query builder. Switching to code mode made it much easier to write and understand queries.
 
+## Future Improvements
+
+- Add alerting using Prometheus Alertmanager  
+- Monitor additional metrics such as disk and network usage
+- Improve dashboard design and add more detailed panels  
+- Deploy the stack to a cloud environment instead of running locally  
+
 ## Screenshots
 
 ### Grafana Dashboard
